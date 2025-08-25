@@ -1,0 +1,213 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yuki: Fronend Developer</title>
+
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <!-- favicon -->
+    <link rel="shortcut icon" href="/logo.png" type="image/x-icon" />
+
+    <!-- Css -->
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="nav">
+      <a href="/">
+        <img src="/logo.png" alt="" class="nav__logo" />
+      </a>
+      <!-- Mobile -->
+      <div class="nav__icon">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 nav__icon-svg nav__icon-svg__open"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+          />
+        </svg>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 nav__icon-svg nav__icon-svg__close hidden"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M6 18 18 6M6 6l12 12"
+          />
+        </svg>
+      </div>
+      <div class="nav__background hidden">&nbsp;</div>
+      <ul class="nav__list--mobile disable">
+        <li class="nav__item"><a href="/" class="link">Home</a></li>
+        <li class="nav__item">
+          <a href="/project.html" class="link">Project</a>
+        </li>
+        <li class="nav__item">
+          <a href="#section-about" class="link">About</a>
+        </li>
+        <li class="nav__item">
+          <a href="#section-contact" class="link">Contact</a>
+        </li>
+      </ul>
+
+      <!-- Laptop -->
+      <ul class="nav__list nav__list--laptop">
+        <li class="nav__item"><a href="/" class="link">Home</a></li>
+        <li class="nav__item">
+          <a href="/project.html" class="link">Project</a>
+        </li>
+        <li class="nav__item">
+          <a href="#section-about" class="link">About</a>
+        </li>
+        <li class="nav__item">
+          <a href="#section-contact" class="link">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header__text-box">
+        <h1 class="heading-primary">Frontend Developer</h1>
+        <p class="text-primary">Hello. I am a software engineer</p>
+      </div>
+
+      <div class="header__img-box">
+        <img src="/logo.png" alt="portfolio" class="header__img" />
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main>
+      <!-- Main: About -->
+      <div class="about" id="section-about">
+        <section class="about__container">
+          <div class="about__text-container">
+            <h2 class="heading-secondary">Path to software Engineer</h2>
+            <p class="text-primary">
+              I’m a detail-oriented problem solver with hands-on experience
+              building responsive web applications using HTML, CSS, JavaScript,
+              and React. My journey into development was shaped by years in
+              international logistics and tech, where I honed skills in complex
+              systems, quality assurance, and cross-team collaboration - all of
+              which led me to pursue frontend development with a strong focus on
+              user experience and reliability.
+            </p>
+          </div>
+
+          <div class="about__image-container">
+            <img
+              src="/images/image-1.png"
+              alt=""
+              class="about__image about__image--1"
+            />
+            <img
+              src="/images/image-2.png"
+              alt=""
+              class="about__image about__image--2"
+            />
+            <img
+              src="/images/image-3.png"
+              alt=""
+              class="about__image about__image--3"
+            />
+          </div>
+          <div class="about__btn-container">
+            <a href="/project.html" class="btn btn--medium">View my projects</a>
+          </div>
+        </section>
+      </div>
+
+      <!-- Skill -->
+      <div class="skill">
+        <p class="skill__chip skill__chip--medium">HTML</p>
+        <p class="skill__chip skill__chip--medium">CSS</p>
+        <p class="skill__chip skill__chip--medium">Sass</p>
+        <p class="skill__chip skill__chip--medium">JavaScript</p>
+        <p class="skill__chip skill__chip--medium">React</p>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <!-- Link icon -->
+      <section class="footer__link-container" id="section-contact">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 footer__link--icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622 1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244"
+          />
+        </svg>
+        <p class="footer__link--text">
+          <a
+            href="https://www.linkedin.com/in/yukijina/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link"
+            >LinkedIn</a
+          >
+        </p>
+        <p class="link--text">
+          <a
+            href="https://github.com/yukijina?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link"
+          >
+            GitHub</a
+          >
+        </p>
+        <p class="footer__link--text">
+          <a href="/images/resume.png" target="_blank" class="link"> Resume</a>
+        </p>
+      </section>
+
+      <!-- Copyright -->
+      <p class="copyright">
+        <span class="current-year"></span>. All rights reserved. Made with
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 icon--heart"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"
+          />
+        </svg>
+      </p>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
